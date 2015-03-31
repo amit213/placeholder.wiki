@@ -1,6 +1,7 @@
 
 
 
+###Basic Python
 
 ######1. first
 <br>
@@ -22,39 +23,21 @@ Follow up Qs.
 > 4.2  While creating a list ```[ some items ]``` to hold 500k items, what's the best approach to find duplicates.
 
 
-
-
-the cloudbased onDoes python allow direct manipulation of the _**private**_ data members of a class?   Please elaborate if yes or no.
+####5. Please share some examples of mutable and immutable data types that you may have used recently.
 Follow up Qs.
 
-> 3.1  Is there anyway to bypass and or enforce this behavior for certain use cases?
+> 5.1  If I gave you a composite list ```[ string, dict, list ]``` containing a dictionary, string, lists etc., how would you flatten it out?
 >
-> 3.2  What is the purpose of functional decorators? Could you list a couple of them that you may have used in your code in past.
+> 5.2  When and how have you used List and dict comprehensions?
 
 
+####6. Which approach do you prefer : `for items in List:` or using *Lambda*? Why?
+Follow up Qs.
 
+> 6.1  List slicing example.
 
-##### Question 1 : 
+###OpenStack
 
-  1.  
+###Cloud
 
-### Question 2 ###
-
-```
-for int in list
-```
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+-----
